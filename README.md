@@ -1,24 +1,28 @@
 <h1 align="center">Hi 👋, I'm Abdullah M Soliman</h1>
-<h3 align="center">A passionate frontend developer from Egypt</h3>
+<h6 align="left">Frontend Developer with hands-on experience building responsive, high-performance web
+applications using React.js, Next.js, and TypeScript. Combines development skills with data
+analysis (SQL, Python, Excel, Power BI), and more than 5 years of IT support and systems
+experience. Delivers complete, user-focused products and turns raw business data into
+clear dashboards and actionable insights.
+</h6>
 
 
 <img src="https://media3.giphy.com/media/Dh5q0sShxgp13DwrvG/200.webp?cid=790b7611pchwvxzne0dswaizk4bx870e3pwea1r7eqga3nf4&ep=v1_gifs_search&rid=200.webp&ct=g" alt="coding" align="right" width="300"/>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bodyhc&label=Profile%20views&color=0e75b6&style=flat" alt="bodyhc" /> </p>
 
-- 🌱 I’m currently learning **BackEnd**
 
 - 💬 Ask me about **Web Development**
 
-- 📫 How to reach me **abdullahsliman920@gmail.com**
+- 📫 How to reach me **abdullah.frontdev1@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://codepen.io/abdullah_m_soliman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="abdullah_m_soliman" height="30" width="40" /></a>
 <a href="https://uiverse.io/profile/Bodyhc" target="blank"><img align="center" src="https://avatars.githubusercontent.com/u/103369066?s=280&v=4" alt="abdullah_m_soliman" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/abdullah soliman" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdullah soliman" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/bodyhc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdullah soliman" height="30" width="40" /></a>
 <a href="https://fb.com/abdullah.slimaan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="abdullah.slimaan" height="30" width="40" /></a>
-<a href="https://instagram.com/vbdullvh_m_solimvn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vbdullvh_m_solimvn" height="30" width="40" /></a>
+<a href="https://instagram.com/3bdullah_soliman1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vbdullvh_m_solimvn" height="30" width="40" /></a>
 <a href="https://www.youtube.com/Abdulla7_2003" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="abdullah m soliman" height="30" width="40" /></a>
 </p>
 
